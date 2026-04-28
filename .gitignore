@@ -1,0 +1,64 @@
+# 🔐 Secrets / variables d'environnement
+.env
+.env.*
+!.env.example
+
+# 🐍 Environnements virtuels Python
+.venv/
+venv/
+env/
+ENV/
+
+# 📦 Dépendances / cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# 🧪 Jupyter
+.ipynb_checkpoints/
+
+# 📊 Données sensibles
+src/*.csv
+*.csv
+
+# 🖼️ Images générées / sorties d'analyse
+*.png
+*.jpg
+*.jpeg
+*.svg
+
+# 📁 Dossiers de sortie fréquents
+outputs/
+reports/
+figures/
+plots/
+data/
+datasets/
+
+# 🧠 Modèles / fichiers lourds
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+*.onnx
+
+# 📝 Logs
+*.log
+logs/
+
+# 🖥️ VS Code / éditeurs
+.vscode/
+.idea/
+
+# 🍎 macOS
+.DS_Store
+
+# 🐧 Linux
+*~
+
+# 🪟 Windows
+Thumbs.db
+Desktop.ini
